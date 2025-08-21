@@ -5,7 +5,7 @@ function App() {
 
   return (
     <>
-     <h1>Hello World Git!</h1>
+     <h1>Биринчи версия 1.1</h1>
     </>
   )
 }
